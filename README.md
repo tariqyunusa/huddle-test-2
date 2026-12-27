@@ -12,3 +12,7 @@ npm run dev
 ```
 
 to start the development server.
+
+## Testing Notes
+
+This repository is used to verify Huddle’s patch review workflow, demonstrating how changes can be proposed, reviewed, and applied through the system.
